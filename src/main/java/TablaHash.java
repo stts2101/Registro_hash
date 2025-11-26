@@ -31,7 +31,6 @@ public class TablaHash {
         return n%1009;
     }
     public boolean isUsuarioRegistrado(String s){
-//        if (keys[])
         int n = hashFuntion(s);
         if (keys[n] == null || Objects.equals(keys[n], "**")){
             return false;
